@@ -1,0 +1,398 @@
+{
+  "device": "Ascend910B3",
+  "model": "Qwen2.5-7B-Instruct",
+  "vllm_eager": {
+    "mode": "vLLM-Ascend-Eager",
+    "init_s": 47.65,
+    "hbm_after_init_mb": -1,
+    "benchmarks": [
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 1,
+        "e2e_latency_s": 6.616,
+        "batch_ttft_ms": 61.3,
+        "tpot_ms": 51.61,
+        "output_tok_per_s": 19.3,
+        "total_tok_per_s": 97.6,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 4,
+        "e2e_latency_s": 7.104,
+        "batch_ttft_ms": 168.55,
+        "tpot_ms": 54.61,
+        "output_tok_per_s": 72.1,
+        "total_tok_per_s": 363.7,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 8,
+        "e2e_latency_s": 7.307,
+        "batch_ttft_ms": 295.01,
+        "tpot_ms": 55.21,
+        "output_tok_per_s": 140.1,
+        "total_tok_per_s": 707.3,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 16,
+        "e2e_latency_s": 7.521,
+        "batch_ttft_ms": 554.79,
+        "tpot_ms": 54.85,
+        "output_tok_per_s": 272.3,
+        "total_tok_per_s": 1375.1,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 32,
+        "e2e_latency_s": 8.205,
+        "batch_ttft_ms": 1080.77,
+        "tpot_ms": 56.1,
+        "output_tok_per_s": 499.2,
+        "total_tok_per_s": 2522.1,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 1,
+        "e2e_latency_s": 13.005,
+        "batch_ttft_ms": 156.45,
+        "tpot_ms": 50.39,
+        "output_tok_per_s": 19.7,
+        "total_tok_per_s": 177.6,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 4,
+        "e2e_latency_s": 14.322,
+        "batch_ttft_ms": 552.54,
+        "tpot_ms": 54.0,
+        "output_tok_per_s": 71.5,
+        "total_tok_per_s": 645.2,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-Eager",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 8,
+        "e2e_latency_s": 14.826,
+        "batch_ttft_ms": 1082.36,
+        "tpot_ms": 53.9,
+        "output_tok_per_s": 138.1,
+        "total_tok_per_s": 1246.5,
+        "npu_hbm_mb": -1
+      }
+    ]
+  },
+  "vllm_aclgraph": {
+    "mode": "vLLM-Ascend-ACLGraph",
+    "init_s": 71.57,
+    "hbm_after_init_mb": -1,
+    "benchmarks": [
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 1,
+        "e2e_latency_s": 1.935,
+        "batch_ttft_ms": 63.34,
+        "tpot_ms": 14.74,
+        "output_tok_per_s": 66.2,
+        "total_tok_per_s": 333.9,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 4,
+        "e2e_latency_s": 2.103,
+        "batch_ttft_ms": 171.96,
+        "tpot_ms": 15.21,
+        "output_tok_per_s": 243.4,
+        "total_tok_per_s": 1228.5,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 8,
+        "e2e_latency_s": 2.326,
+        "batch_ttft_ms": 297.89,
+        "tpot_ms": 15.97,
+        "output_tok_per_s": 440.2,
+        "total_tok_per_s": 2221.9,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 16,
+        "e2e_latency_s": 2.796,
+        "batch_ttft_ms": 558.37,
+        "tpot_ms": 17.62,
+        "output_tok_per_s": 732.4,
+        "total_tok_per_s": 3698.6,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 512,
+        "out_len": 128,
+        "batch_size": 32,
+        "e2e_latency_s": 3.476,
+        "batch_ttft_ms": 1082.07,
+        "tpot_ms": 18.85,
+        "output_tok_per_s": 1178.5,
+        "total_tok_per_s": 5954.3,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 1,
+        "e2e_latency_s": 4.035,
+        "batch_ttft_ms": 156.26,
+        "tpot_ms": 15.21,
+        "output_tok_per_s": 63.4,
+        "total_tok_per_s": 572.4,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 4,
+        "e2e_latency_s": 4.596,
+        "batch_ttft_ms": 551.41,
+        "tpot_ms": 15.86,
+        "output_tok_per_s": 222.8,
+        "total_tok_per_s": 2010.5,
+        "npu_hbm_mb": -1
+      },
+      {
+        "mode": "vLLM-Ascend-ACLGraph",
+        "in_len": 2048,
+        "out_len": 256,
+        "batch_size": 8,
+        "e2e_latency_s": 5.499,
+        "batch_ttft_ms": 1093.51,
+        "tpot_ms": 17.28,
+        "output_tok_per_s": 372.4,
+        "total_tok_per_s": 3360.7,
+        "npu_hbm_mb": -1
+      }
+    ]
+  },
+  "npu_profiling": {
+    "prefill_512": {
+      "phase": "prefill_512",
+      "iters": 3,
+      "wall_ms_per_iter": 2098.44,
+      "total_npu_kernel_ms_all_iters": 171.999,
+      "npu_kernel_ms_per_iter": 57.333,
+      "top_npu_ops": [
+        {
+          "op_type": "MatMulV2",
+          "count": 591,
+          "total_ms": 122.945,
+          "avg_us": 208.03,
+          "share_pct": 71.48
+        },
+        {
+          "op_type": "Mul",
+          "count": 771,
+          "total_ms": 11.26,
+          "avg_us": 14.6,
+          "share_pct": 6.55
+        },
+        {
+          "op_type": "Transpose",
+          "count": 342,
+          "total_ms": 7.341,
+          "avg_us": 21.46,
+          "share_pct": 4.27
+        },
+        {
+          "op_type": "FlashAttentionScore",
+          "count": 84,
+          "total_ms": 4.643,
+          "avg_us": 55.28,
+          "share_pct": 2.7
+        },
+        {
+          "op_type": "Add",
+          "count": 510,
+          "total_ms": 3.841,
+          "avg_us": 7.53,
+          "share_pct": 2.23
+        },
+        {
+          "op_type": "Cast",
+          "count": 612,
+          "total_ms": 3.393,
+          "avg_us": 5.54,
+          "share_pct": 1.97
+        },
+        {
+          "op_type": "ReduceMean",
+          "count": 171,
+          "total_ms": 3.193,
+          "avg_us": 18.67,
+          "share_pct": 1.86
+        },
+        {
+          "op_type": "AsStrided",
+          "count": 336,
+          "total_ms": 2.935,
+          "avg_us": 8.73,
+          "share_pct": 1.71
+        },
+        {
+          "op_type": "Pows",
+          "count": 171,
+          "total_ms": 2.867,
+          "avg_us": 16.77,
+          "share_pct": 1.67
+        },
+        {
+          "op_type": "Swish",
+          "count": 84,
+          "total_ms": 2.753,
+          "avg_us": 32.77,
+          "share_pct": 1.6
+        },
+        {
+          "op_type": "Triu",
+          "count": 84,
+          "total_ms": 2.349,
+          "avg_us": 27.96,
+          "share_pct": 1.37
+        },
+        {
+          "op_type": "Neg",
+          "count": 168,
+          "total_ms": 1.332,
+          "avg_us": 7.93,
+          "share_pct": 0.77
+        }
+      ]
+    },
+    "decode_10steps": {
+      "phase": "decode_10steps",
+      "iters": 10,
+      "wall_ms_per_iter": 1014.2,
+      "total_npu_kernel_ms_all_iters": 171.422,
+      "npu_kernel_ms_per_iter": 17.142,
+      "top_npu_ops": [
+        {
+          "op_type": "MatMulV2",
+          "count": 1970,
+          "total_ms": 130.439,
+          "avg_us": 66.21,
+          "share_pct": 76.09
+        },
+        {
+          "op_type": "FlashAttentionScore",
+          "count": 280,
+          "total_ms": 10.394,
+          "avg_us": 37.12,
+          "share_pct": 6.06
+        },
+        {
+          "op_type": "Mul",
+          "count": 2570,
+          "total_ms": 7.571,
+          "avg_us": 2.95,
+          "share_pct": 4.42
+        },
+        {
+          "op_type": "ConcatD",
+          "count": 1130,
+          "total_ms": 6.685,
+          "avg_us": 5.92,
+          "share_pct": 3.9
+        },
+        {
+          "op_type": "ReduceMean",
+          "count": 570,
+          "total_ms": 3.277,
+          "avg_us": 5.75,
+          "share_pct": 1.91
+        },
+        {
+          "op_type": "Cast",
+          "count": 2020,
+          "total_ms": 3.193,
+          "avg_us": 1.58,
+          "share_pct": 1.86
+        },
+        {
+          "op_type": "Add",
+          "count": 1700,
+          "total_ms": 2.988,
+          "avg_us": 1.76,
+          "share_pct": 1.74
+        },
+        {
+          "op_type": "Slice",
+          "count": 1120,
+          "total_ms": 2.344,
+          "avg_us": 2.09,
+          "share_pct": 1.37
+        },
+        {
+          "op_type": "Pows",
+          "count": 570,
+          "total_ms": 1.461,
+          "avg_us": 2.56,
+          "share_pct": 0.85
+        },
+        {
+          "op_type": "Swish",
+          "count": 280,
+          "total_ms": 1.062,
+          "avg_us": 3.79,
+          "share_pct": 0.62
+        },
+        {
+          "op_type": "Neg",
+          "count": 560,
+          "total_ms": 0.829,
+          "avg_us": 1.48,
+          "share_pct": 0.48
+        },
+        {
+          "op_type": "Rsqrt",
+          "count": 570,
+          "total_ms": 0.745,
+          "avg_us": 1.31,
+          "share_pct": 0.43
+        }
+      ]
+    }
+  }
+}

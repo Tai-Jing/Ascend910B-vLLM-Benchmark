@@ -1,0 +1,7 @@
+torch>=2.5.0
+torch_npu>=2.5.0
+transformers>=4.48.0
+vllm>=0.7.0
+vllm-ascend>=0.7.0
+safetensors>=0.4.5
+modelscope>=1.20.0

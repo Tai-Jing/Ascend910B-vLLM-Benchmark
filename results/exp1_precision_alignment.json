@@ -1,0 +1,90 @@
+{
+  "device": "Ascend910B3",
+  "model": "Qwen2.5-7B-Instruct",
+  "meta": {
+    "hf_bf16": {
+      "load_s": 4.94,
+      "peak_hbm_gb": 14.27
+    },
+    "hf_fp16": {
+      "load_s": 5.86,
+      "peak_hbm_gb": 14.27
+    },
+    "vllm_eager": {
+      "load_s": 57.34,
+      "batch_gen_s": 4.08
+    },
+    "vllm_aclgraph": {
+      "load_s": 76.53,
+      "batch_gen_s": 1.37
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "HF-BF16 vs HF-FP16",
+      "num_prompts": 12,
+      "first_token_top1_match_rate": 1.0,
+      "first_token_top5_overlap": 1.0,
+      "shared_top5_logprob_mean_abs_diff": 0.114731,
+      "shared_top5_logprob_max_abs_diff": 0.45312,
+      "greedy_64tok_exact_match_rate": 0.5833,
+      "greedy_token_match_ratio_avg": 0.7915,
+      "mean_first_divergence_pos": 26.8,
+      "full_logits_cosine_sim_avg": 0.999827,
+      "full_logits_max_abs_diff_avg": 0.32292
+    },
+    {
+      "comparison": "HF-BF16 vs vLLM-Ascend-Eager",
+      "num_prompts": 12,
+      "first_token_top1_match_rate": 1.0,
+      "first_token_top5_overlap": 0.9833,
+      "shared_top5_logprob_mean_abs_diff": 0.092448,
+      "shared_top5_logprob_max_abs_diff": 0.485342,
+      "greedy_64tok_exact_match_rate": 0.1667,
+      "greedy_token_match_ratio_avg": 0.428,
+      "mean_first_divergence_pos": 16.4
+    },
+    {
+      "comparison": "HF-BF16 vs vLLM-Ascend-ACLGraph",
+      "num_prompts": 12,
+      "first_token_top1_match_rate": 1.0,
+      "first_token_top5_overlap": 0.9833,
+      "shared_top5_logprob_mean_abs_diff": 0.088164,
+      "shared_top5_logprob_max_abs_diff": 0.485342,
+      "greedy_64tok_exact_match_rate": 0.25,
+      "greedy_token_match_ratio_avg": 0.5443,
+      "mean_first_divergence_pos": 19.89
+    },
+    {
+      "comparison": "vLLM-Eager vs vLLM-ACLGraph",
+      "num_prompts": 12,
+      "first_token_top1_match_rate": 1.0,
+      "first_token_top5_overlap": 1.0,
+      "shared_top5_logprob_mean_abs_diff": 0.008163,
+      "shared_top5_logprob_max_abs_diff": 0.239781,
+      "greedy_64tok_exact_match_rate": 0.5833,
+      "greedy_token_match_ratio_avg": 0.8278,
+      "mean_first_divergence_pos": 31.4
+    }
+  ],
+  "sample_outputs": [
+    {
+      "prompt": "Explain the difference between prefill and decode stages in LLM inference in two concise sentences.",
+      "hf_bf16": "The prefill stage initializes the model with an input sequence to set the context for the generation task. The decode stage generates the output sequence token ",
+      "vllm_eager": "The prefill stage initializes the model with input tokens to set the context, while the decode stage generates output tokens one by one based on the model's pre",
+      "vllm_graph": "The prefill stage initializes the model with an input sequence to set the context for the generation task. The decode stage generates the output sequence token "
+    },
+    {
+      "prompt": "What is 17 * 23 + 45? Show the final number clearly.",
+      "hf_bf16": "First, calculate \\(17 \\times 23\\):\n\n\\[17 \\times 23 = 391\\]\n\nNext, add 45 to the result:\n\n\\[391 + 45 = 436\\]\n\nSo, the final number is \\(436\\",
+      "vllm_eager": "First, calculate the multiplication:\n\n\\[ 17 \\times 23 = 391 \\]\n\nThen, add 45 to the result:\n\n\\[ 391 + 45 = 436 \\]\n\nSo, the final number is 436.",
+      "vllm_graph": "First, calculate the multiplication:\n\n\\[ 17 \\times 23 = 391 \\]\n\nThen, add 45 to the result:\n\n\\[ 391 + 45 = 436 \\]\n\nSo, the final number is 436."
+    },
+    {
+      "prompt": "Write a Python function to compute the nth Fibonacci number iteratively.",
+      "hf_bf16": "Certainly! Below is a Python function that computes the nth Fibonacci number using an iterative approach:\n\n```python\ndef fibonacci(n):\n    if n <= 0:\n        re",
+      "vllm_eager": "Certainly! Below is a Python function that computes the nth Fibonacci number using an iterative approach:\n\n```python\ndef fibonacci(n):\n    if n <= 0:\n        re",
+      "vllm_graph": "Certainly! Below is a Python function that computes the nth Fibonacci number using an iterative approach:\n\n```python\ndef fibonacci(n):\n    if n <= 0:\n        re"
+    }
+  ]
+}
